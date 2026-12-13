@@ -1,0 +1,4 @@
+- [ ] Add Cloud Firestore dependency to build.gradle
+- [ ] Update Room entities with sync metadata (`isDirty`, `isDeleted`, `lastModified`)
+- [ ] Implement SyncManager for two-way synchronization with Firestore (`users/{userId}/...`)
+- [ ] Verify build successfully

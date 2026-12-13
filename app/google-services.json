@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "715107812735",
+    "project_id": "life-manager-aa484",
+    "storage_bucket": "life-manager-aa484.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:715107812735:android:b7309bea26d1913749864a",
+        "android_client_info": {
+          "package_name": "com.example.lifemanager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDZqXxfpS81mc81GPx4sYfiNkXVEODPBMo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:715107812735:android:1b2b825ffa20e52749864a",
+        "android_client_info": {
+          "package_name": "com.example.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDZqXxfpS81mc81GPx4sYfiNkXVEODPBMo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
